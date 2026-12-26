@@ -18,4 +18,4 @@ catch(RuntimeException $e){ check('insufficient funds rejected',true); }
 
 try{ $svc->transfer((int)$demo['id'],'demo@moneti.test',1000,'txn_test_3','key-3'); check('self transfer rejected',false);}
 catch(InvalidArgumentException $e){ check('self transfer rejected',true); }
-echo "All tests passed.\n"; unlink($tmp);
+echo "All tests passed.\n"; @unlink($tmp);
